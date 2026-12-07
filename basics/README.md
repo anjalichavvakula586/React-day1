@@ -249,13 +249,10 @@ Practised the following questions through a mock technical interview.
 
 ---
 
-## 🛠️ 07. Technologies & Tools
-
-\<p>   \<img src="[https://img.shields.io/badge/React.js-20232A?style=flat&logo=react&logoColor=61DAFB](https://img.shields.io/badge/React.js-20232A?style=flat\&logo=react\&logoColor=61DAFB)" />   \<img src="[https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat\&logo=javascript\&logoColor=black)" />   \<img src="[https://img.shields.io/badge/JSX-61DAFB?style=flat&logo=react&logoColor=black](https://img.shields.io/badge/JSX-61DAFB?style=flat\&logo=react\&logoColor=black)" />   \<img src="[https://img.shields.io/badge/VS%20Code-007ACC?style=flat&logo=visualstudiocode&logoColor=white](https://img.shields.io/badge/VS%20Code-007ACC?style=flat\&logo=visualstudiocode\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white](https://img.shields.io/badge/Git-F05032?style=flat\&logo=git\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=flat\&logo=github\&logoColor=white)" /> \</p>
 
 ---
 
-## 📅 08. 25-Day Learning Progress
+## 📅 07. 25-Day Learning Progress
 
 | Day   | Topics                             | Status |
 | ----- | ---------------------------------- | ------ |
@@ -265,7 +262,7 @@ Practised the following questions through a mock technical interview.
 
 ---
 
-## ❤️ 09. Learning Reflection
+## ❤️ 08. Learning Reflection
 
 Day 01 helped me understand the foundation of React development.
 
