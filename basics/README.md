@@ -2,11 +2,6 @@
 
 \<h2 align="center">⚛️ React Fundamentals | Components | Props\</h2>
 
-\<p align="center">
-&#x20; \<img src="[https://img.shields.io/badge/Day-01-orange?style=for-the-badge](https://img.shields.io/badge/Day-01-orange?style=for-the-badge)" />
-&#x20; \<img src="[https://img.shields.io/badge/Challenge-25%20Days-blueviolet?style=for-the-badge](https://img.shields.io/badge/Challenge-25%20Days-blueviolet?style=for-the-badge)" />
-&#x20; \<img src="[https://img.shields.io/badge/Status-Completed-success?style=for-the-badge](https://img.shields.io/badge/Status-Completed-success?style=for-the-badge)" />
-\</p>
 
 \<p align="center">
 &#x20; \<b>Learning React one day at a time — building concepts, writing code, and improving problem-solving skills.\</b>
