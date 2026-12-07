@@ -1,11 +1,8 @@
 # 🚀 25 Days of React.js – Day 01
 
-\<h2 align="center">⚛️ React Fundamentals | Components | Props\</h2>
+## ⚛️ React Fundamentals | Components | Props
 
 
-\<p align="center">
-&#x20; \<b>Learning React one day at a time — building concepts, writing code, and improving problem-solving skills.\</b>
-\</p>
 
 ---
 
